@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:25:50+09:00",
+  "generatedAt": "2026-12-05T11:16:13+09:00",
   "timezone": "Asia/Tokyo",
   "source": {
     "name": "SBI証券 投資信託 基準価額",
@@ -13,22 +13,22 @@
       "fundSecCode": "04311181",
       "status": "ok",
       "latest": {
-        "date": "2026/12/03",
-        "value": 91994,
-        "dailyChange": -514,
-        "dailyPercent": -0.56
+        "date": "2026/12/04",
+        "value": 91602,
+        "dailyChange": -392,
+        "dailyPercent": -0.43
       },
       "monthComparison": {
-        "change": -1304,
-        "percent": -1.4,
-        "referenceDate": "2026/11/02",
-        "referenceValue": 93298
+        "change": -1908,
+        "percent": -2.04,
+        "referenceDate": "2026/11/04",
+        "referenceValue": 93510
       },
       "yearComparison": {
-        "change": 4208,
-        "percent": 4.79,
-        "referenceDate": "2025/12/03",
-        "referenceValue": 87786
+        "change": 4687,
+        "percent": 5.39,
+        "referenceDate": "2025/12/04",
+        "referenceValue": 86915
       },
       "links": {
         "detail": "https://site0.sbisec.co.jp/marble/fund/history/standardprice.do?fund_sec_code=04311181",
@@ -46,22 +46,22 @@
       "fundSecCode": "04312257",
       "status": "ok",
       "latest": {
-        "date": "2026/12/03",
-        "value": 13753,
-        "dailyChange": -150,
-        "dailyPercent": -1.08
+        "date": "2026/12/04",
+        "value": 13943,
+        "dailyChange": 190,
+        "dailyPercent": 1.38
       },
       "monthComparison": {
-        "change": -1910,
-        "percent": -12.19,
-        "referenceDate": "2026/11/02",
-        "referenceValue": 15663
+        "change": -1674,
+        "percent": -10.72,
+        "referenceDate": "2026/11/04",
+        "referenceValue": 15617
       },
       "yearComparison": {
-        "change": 1599,
-        "percent": 13.16,
-        "referenceDate": "2025/12/03",
-        "referenceValue": 12154
+        "change": 1795,
+        "percent": 14.78,
+        "referenceDate": "2025/12/04",
+        "referenceValue": 12148
       },
       "links": {
         "detail": "https://site0.sbisec.co.jp/marble/fund/history/standardprice.do?fund_sec_code=04312257",
@@ -79,22 +79,22 @@
       "fundSecCode": "0431C171",
       "status": "ok",
       "latest": {
-        "date": "2026/12/03",
-        "value": 21300,
-        "dailyChange": 33,
-        "dailyPercent": 0.16
+        "date": "2026/12/04",
+        "value": 21575,
+        "dailyChange": 275,
+        "dailyPercent": 1.29
       },
       "monthComparison": {
-        "change": 150,
-        "percent": 0.71,
-        "referenceDate": "2026/11/02",
-        "referenceValue": 21150
+        "change": -150,
+        "percent": -0.69,
+        "referenceDate": "2026/11/04",
+        "referenceValue": 21725
       },
       "yearComparison": {
-        "change": 1351,
-        "percent": 6.77,
-        "referenceDate": "2025/12/03",
-        "referenceValue": 19949
+        "change": 1469,
+        "percent": 7.31,
+        "referenceDate": "2025/12/04",
+        "referenceValue": 20106
       },
       "links": {
         "detail": "https://site0.sbisec.co.jp/marble/fund/history/standardprice.do?fund_sec_code=0431C171",
@@ -112,22 +112,22 @@
       "fundSecCode": "03315177",
       "status": "ok",
       "latest": {
-        "date": "2026/12/03",
-        "value": 66822,
-        "dailyChange": 445,
-        "dailyPercent": 0.67
+        "date": "2026/12/04",
+        "value": 72734,
+        "dailyChange": 5912,
+        "dailyPercent": 8.85
       },
       "monthComparison": {
-        "change": 1128,
-        "percent": 1.72,
-        "referenceDate": "2026/11/02",
-        "referenceValue": 65694
+        "change": 9632,
+        "percent": 15.26,
+        "referenceDate": "2026/11/04",
+        "referenceValue": 63102
       },
       "yearComparison": {
-        "change": 19426,
-        "percent": 40.99,
-        "referenceDate": "2025/12/03",
-        "referenceValue": 47396
+        "change": 24966,
+        "percent": 52.27,
+        "referenceDate": "2025/12/04",
+        "referenceValue": 47768
       },
       "links": {
         "detail": "https://site0.sbisec.co.jp/marble/fund/history/standardprice.do?fund_sec_code=03315177",
@@ -145,22 +145,22 @@
       "fundSecCode": "42311179",
       "status": "ok",
       "latest": {
-        "date": "2026/12/03",
-        "value": 35218,
-        "dailyChange": -126,
-        "dailyPercent": -0.36
+        "date": "2026/12/04",
+        "value": 36158,
+        "dailyChange": 940,
+        "dailyPercent": 2.67
       },
       "monthComparison": {
-        "change": 217,
-        "percent": 0.62,
-        "referenceDate": "2026/11/02",
-        "referenceValue": 35001
+        "change": 660,
+        "percent": 1.86,
+        "referenceDate": "2026/11/04",
+        "referenceValue": 35498
       },
       "yearComparison": {
-        "change": 5078,
-        "percent": 16.85,
-        "referenceDate": "2025/12/03",
-        "referenceValue": 30140
+        "change": 5704,
+        "percent": 18.73,
+        "referenceDate": "2025/12/04",
+        "referenceValue": 30454
       },
       "links": {
         "detail": "https://site0.sbisec.co.jp/marble/fund/history/standardprice.do?fund_sec_code=42311179",
@@ -178,22 +178,22 @@
       "fundSecCode": "4231118C",
       "status": "ok",
       "latest": {
-        "date": "2026/12/03",
-        "value": 35581,
-        "dailyChange": 120,
-        "dailyPercent": 0.34
+        "date": "2026/12/04",
+        "value": 37430,
+        "dailyChange": 1849,
+        "dailyPercent": 5.2
       },
       "monthComparison": {
-        "change": 888,
-        "percent": 2.56,
-        "referenceDate": "2026/11/02",
-        "referenceValue": 34693
+        "change": 2859,
+        "percent": 8.27,
+        "referenceDate": "2026/11/04",
+        "referenceValue": 34571
       },
       "yearComparison": {
-        "change": 8286,
-        "percent": 30.36,
-        "referenceDate": "2025/12/03",
-        "referenceValue": 27295
+        "change": 9951,
+        "percent": 36.21,
+        "referenceDate": "2025/12/04",
+        "referenceValue": 27479
       },
       "links": {
         "detail": "https://site0.sbisec.co.jp/marble/fund/history/standardprice.do?fund_sec_code=4231118C",
@@ -211,22 +211,22 @@
       "fundSecCode": "47312201",
       "status": "ok",
       "latest": {
-        "date": "2026/12/03",
-        "value": 42669,
-        "dailyChange": -214,
-        "dailyPercent": -0.5
+        "date": "2026/12/04",
+        "value": 42999,
+        "dailyChange": 330,
+        "dailyPercent": 0.77
       },
       "monthComparison": {
-        "change": -2563,
-        "percent": -5.67,
-        "referenceDate": "2026/11/02",
-        "referenceValue": 45232
+        "change": -2096,
+        "percent": -4.65,
+        "referenceDate": "2026/11/04",
+        "referenceValue": 45095
       },
       "yearComparison": {
-        "change": 5455,
-        "percent": 14.66,
-        "referenceDate": "2025/12/03",
-        "referenceValue": 37214
+        "change": 6321,
+        "percent": 17.23,
+        "referenceDate": "2025/12/04",
+        "referenceValue": 36678
       },
       "links": {
         "detail": "https://site0.sbisec.co.jp/marble/fund/history/standardprice.do?fund_sec_code=47312201",
@@ -245,22 +245,22 @@
       "selectionNote": "ご指定名には複数の為替ヘッジ・分配型があります。このサンプルでは「為替ヘッジなし（隔月分配）」を設定しています。",
       "status": "ok",
       "latest": {
-        "date": "2026/12/03",
-        "value": 11246,
-        "dailyChange": -10,
-        "dailyPercent": -0.09
+        "date": "2026/12/04",
+        "value": 11249,
+        "dailyChange": 3,
+        "dailyPercent": 0.03
       },
       "monthComparison": {
-        "change": 51,
-        "percent": 0.46,
-        "referenceDate": "2026/11/02",
-        "referenceValue": 11195
+        "change": 13,
+        "percent": 0.12,
+        "referenceDate": "2026/11/04",
+        "referenceValue": 11236
       },
       "yearComparison": {
-        "change": -209,
-        "percent": -1.82,
-        "referenceDate": "2025/12/03",
-        "referenceValue": 11455
+        "change": -186,
+        "percent": -1.63,
+        "referenceDate": "2025/12/04",
+        "referenceValue": 11435
       },
       "links": {
         "detail": "https://site0.sbisec.co.jp/marble/fund/history/standardprice.do?fund_sec_code=5331123A",
@@ -278,22 +278,22 @@
       "fundSecCode": "64311159",
       "status": "ok",
       "latest": {
-        "date": "2026/12/03",
-        "value": 23027,
-        "dailyChange": 29,
-        "dailyPercent": 0.13
+        "date": "2026/12/04",
+        "value": 22813,
+        "dailyChange": -214,
+        "dailyPercent": -0.93
       },
       "monthComparison": {
-        "change": 332,
-        "percent": 1.46,
-        "referenceDate": "2026/11/02",
-        "referenceValue": 22695
+        "change": 287,
+        "percent": 1.27,
+        "referenceDate": "2026/11/04",
+        "referenceValue": 22526
       },
       "yearComparison": {
-        "change": 1593,
-        "percent": 7.43,
-        "referenceDate": "2025/12/03",
-        "referenceValue": 21434
+        "change": 1075,
+        "percent": 4.95,
+        "referenceDate": "2025/12/04",
+        "referenceValue": 21738
       },
       "links": {
         "detail": "https://site0.sbisec.co.jp/marble/fund/history/standardprice.do?fund_sec_code=64311159",
@@ -311,22 +311,22 @@
       "fundSecCode": "79314186",
       "status": "ok",
       "latest": {
-        "date": "2026/12/03",
-        "value": 57225,
-        "dailyChange": -485,
-        "dailyPercent": -0.84
+        "date": "2026/12/04",
+        "value": 57812,
+        "dailyChange": 587,
+        "dailyPercent": 1.03
       },
       "monthComparison": {
-        "change": -5224,
-        "percent": -8.37,
-        "referenceDate": "2026/11/02",
-        "referenceValue": 62449
+        "change": -3475,
+        "percent": -5.67,
+        "referenceDate": "2026/11/04",
+        "referenceValue": 61287
       },
       "yearComparison": {
-        "change": 4874,
-        "percent": 9.31,
-        "referenceDate": "2025/12/03",
-        "referenceValue": 52351
+        "change": 5662,
+        "percent": 10.86,
+        "referenceDate": "2025/12/04",
+        "referenceValue": 52150
       },
       "links": {
         "detail": "https://site0.sbisec.co.jp/marble/fund/history/standardprice.do?fund_sec_code=79314186",
@@ -344,22 +344,22 @@
       "fundSecCode": "8931111A",
       "status": "ok",
       "latest": {
-        "date": "2026/12/03",
-        "value": 21477,
-        "dailyChange": -84,
-        "dailyPercent": -0.39
+        "date": "2026/12/04",
+        "value": 21184,
+        "dailyChange": -293,
+        "dailyPercent": -1.36
       },
       "monthComparison": {
-        "change": -1116,
-        "percent": -4.94,
-        "referenceDate": "2026/11/02",
-        "referenceValue": 22593
+        "change": -1085,
+        "percent": -4.87,
+        "referenceDate": "2026/11/04",
+        "referenceValue": 22269
       },
       "yearComparison": {
-        "change": 155,
-        "percent": 0.73,
-        "referenceDate": "2025/12/03",
-        "referenceValue": 21322
+        "change": -335,
+        "percent": -1.56,
+        "referenceDate": "2025/12/04",
+        "referenceValue": 21519
       },
       "links": {
         "detail": "https://site0.sbisec.co.jp/marble/fund/history/standardprice.do?fund_sec_code=8931111A",
@@ -377,22 +377,22 @@
       "fundSecCode": "89311174",
       "status": "ok",
       "latest": {
-        "date": "2026/12/03",
-        "value": 24156,
-        "dailyChange": 192,
-        "dailyPercent": 0.8
+        "date": "2026/12/04",
+        "value": 24292,
+        "dailyChange": 136,
+        "dailyPercent": 0.56
       },
       "monthComparison": {
-        "change": -175,
-        "percent": -0.72,
-        "referenceDate": "2026/11/02",
-        "referenceValue": 24331
+        "change": 66,
+        "percent": 0.27,
+        "referenceDate": "2026/11/04",
+        "referenceValue": 24226
       },
       "yearComparison": {
-        "change": -977,
-        "percent": -3.89,
-        "referenceDate": "2025/12/03",
-        "referenceValue": 25133
+        "change": -1065,
+        "percent": -4.2,
+        "referenceDate": "2025/12/04",
+        "referenceValue": 25357
       },
       "links": {
         "detail": "https://site0.sbisec.co.jp/marble/fund/history/standardprice.do?fund_sec_code=89311174",
@@ -410,22 +410,22 @@
       "fundSecCode": "89311237",
       "status": "ok",
       "latest": {
-        "date": "2026/12/03",
-        "value": 20017,
-        "dailyChange": 317,
-        "dailyPercent": 1.61
+        "date": "2026/12/04",
+        "value": 19457,
+        "dailyChange": -560,
+        "dailyPercent": -2.8
       },
       "monthComparison": {
-        "change": -479,
-        "percent": -2.34,
-        "referenceDate": "2026/11/02",
-        "referenceValue": 20496
+        "change": -773,
+        "percent": -3.82,
+        "referenceDate": "2026/11/04",
+        "referenceValue": 20230
       },
       "yearComparison": {
-        "change": 4034,
-        "percent": 25.24,
-        "referenceDate": "2025/12/03",
-        "referenceValue": 15983
+        "change": 3108,
+        "percent": 19.01,
+        "referenceDate": "2025/12/04",
+        "referenceValue": 16349
       },
       "links": {
         "detail": "https://site0.sbisec.co.jp/marble/fund/history/standardprice.do?fund_sec_code=89311237",
@@ -443,22 +443,22 @@
       "fundSecCode": "89311239",
       "status": "ok",
       "latest": {
-        "date": "2026/12/03",
-        "value": 11795,
-        "dailyChange": -223,
-        "dailyPercent": -1.86
+        "date": "2026/12/04",
+        "value": 11797,
+        "dailyChange": 2,
+        "dailyPercent": 0.02
       },
       "monthComparison": {
-        "change": 1505,
-        "percent": 14.63,
-        "referenceDate": "2026/11/02",
-        "referenceValue": 10290
+        "change": 1127,
+        "percent": 10.56,
+        "referenceDate": "2026/11/04",
+        "referenceValue": 10670
       },
       "yearComparison": {
-        "change": -177,
-        "percent": -1.48,
-        "referenceDate": "2025/12/03",
-        "referenceValue": 11972
+        "change": -9,
+        "percent": -0.08,
+        "referenceDate": "2025/12/04",
+        "referenceValue": 11806
       },
       "links": {
         "detail": "https://site0.sbisec.co.jp/marble/fund/history/standardprice.do?fund_sec_code=89311239",
@@ -476,22 +476,22 @@
       "fundSecCode": "8931A236",
       "status": "ok",
       "latest": {
-        "date": "2026/12/03",
-        "value": 21020,
-        "dailyChange": 239,
-        "dailyPercent": 1.15
+        "date": "2026/12/04",
+        "value": 21620,
+        "dailyChange": 600,
+        "dailyPercent": 2.85
       },
       "monthComparison": {
-        "change": -1040,
-        "percent": -4.71,
-        "referenceDate": "2026/11/02",
-        "referenceValue": 22060
+        "change": -722,
+        "percent": -3.23,
+        "referenceDate": "2026/11/04",
+        "referenceValue": 22342
       },
       "yearComparison": {
-        "change": -2398,
-        "percent": -10.24,
-        "referenceDate": "2025/12/03",
-        "referenceValue": 23418
+        "change": -1935,
+        "percent": -8.21,
+        "referenceDate": "2025/12/04",
+        "referenceValue": 23555
       },
       "links": {
         "detail": "https://site0.sbisec.co.jp/marble/fund/history/standardprice.do?fund_sec_code=8931A236",
